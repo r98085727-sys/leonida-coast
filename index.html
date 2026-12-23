@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#071b2a">
+  <title>Leonida Coast</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div id="loading"><div class="loader-mark">LC</div><strong>LEONIDA COAST</strong><span>Building the coast…</span></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">LC</span><span>LEONIDA <b>COAST</b></span></div>
+    <div class="hud"><span id="clock">08:30</span><span class="cash">$2,500</span></div>
+  </header>
+  <section class="mission"><small>CURRENT OBJECTIVE</small><b id="mission-title">A fresh start</b><span id="mission-desc">Explore the coast and find the yellow pickup.</span></section>
+  <div id="toast"></div>
+  <div id="crosshair">＋</div>
+
+  <section id="phone" class="phone hidden">
+    <div class="phone-shell">
+      <div class="phone-notch"></div>
+      <div class="phone-status"><span>9:41</span><span>● ▰ ▰</span></div>
+      <div class="phone-head"><span>iFRUIT</span><button id="close-phone">✕</button></div>
+      <div id="phone-home" class="phone-screen">
+        <div class="phone-greeting">Good afternoon,<br><b>Coast resident.</b></div>
+        <div class="app-grid">
+          <button class="app" data-app="map"><i class="app-map">⌖</i>Map</button>
+          <button class="app" data-app="messages"><i class="app-msg">✉</i>Messages</button>
+          <button class="app" data-app="bank"><i class="app-bank">$</i>Bank</button>
+          <button class="app" data-app="vehicles"><i class="app-car">▰</i>Vehicles</button>
+          <button class="app" data-app="camera"><i class="app-cam">◉</i>Camera</button>
+          <button class="app" data-app="settings"><i class="app-set">⚙</i>Settings</button>
+        </div>
+        <div class="phone-widget"><small>LEONIDA WEATHER</small><strong>☀  29°</strong><span>Sunny along the coast</span></div>
+      </div>
+      <div id="phone-detail" class="phone-screen hidden">
+        <button id="phone-back" class="back">‹ Home</button>
+        <h3 id="phone-title">Map</h3>
+        <div id="phone-content"></div>
+      </div>
+      <div class="phone-bottom"><span></span></div>
+    </div>
+  </section>
+
+  <div class="interaction-hint" id="hint">Press E to interact</div>
+  <div class="controls-desktop">WASD move · Shift run · Space jump · E enter/exit · F phone · Drag to look</div>
+
+  <div id="mobile-ui">
+    <div id="joystick"><div id="stick"></div></div>
+    <div id="look-zone"></div>
+    <div class="mobile-actions">
+      <button id="phone-btn" class="round">▣</button>
+      <button id="enter-btn" class="round">E</button>
+      <button id="jump-btn" class="round">↑</button>
+    </div>
+    <div id="drive-controls" class="drive-controls hidden">
+      <button id="left-btn">◀</button><button id="brake-btn">BRAKE</button><button id="right-btn">▶</button><button id="gas-btn">GAS</button>
+    </div>
+  </div>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
